@@ -16,7 +16,7 @@ import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
 
 @RunWith(RobolectricTestRunner.class)
-@Config(sdk = 32)
+@Config(sdk = {31, 32})
 public class AndroidCompatibilityTest {
     @Test
     public void notificationStopWorksOnMinimumAndroidVersion() {
